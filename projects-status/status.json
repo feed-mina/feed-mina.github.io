@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:48:18.266Z",
+  "generatedAt": "2026-12-05T07:28:03.238Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -89,13 +89,13 @@
       "live": "https://feed-mina.github.io",
       "ok": true,
       "prs": {
-        "open": 1,
+        "open": 0,
         "draft": 0,
         "stale": 0
       },
       "main": {
-        "date": "2026-12-04T16:53:41Z",
-        "message": "chore(projects-status): update status"
+        "date": "2026-12-05T02:08:49Z",
+        "message": "Merge pull request #37 from feed-mina/codex/work-cycle-demo-latest-20261116"
       },
       "build": {
         "state": "none",
@@ -106,7 +106,7 @@
       "deploy": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-04T16:54:48Z"
+        "date": "2026-12-05T02:09:39Z"
       }
     },
     {
@@ -197,7 +197,7 @@
   "summary": {
     "fail": 0,
     "recent7": 2,
-    "openPr": 3,
+    "openPr": 2,
     "draftPr": 2,
     "manual": 1
   }
