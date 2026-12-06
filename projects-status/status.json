@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:51:33.219Z",
+  "generatedAt": "2026-12-06T13:14:19.955Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -65,13 +65,13 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-01T06:18:43Z",
-        "message": "Merge pull request #27 from feed-mina/claude/phone-pc-remote-control"
+        "date": "2026-12-06T09:34:40Z",
+        "message": "Merge pull request #28 from feed-mina/codex/consolidate-hub-branches-20261206"
       },
       "build": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-01T06:20:10Z",
+        "date": "2026-12-06T09:36:33Z",
         "url": "https://github.com/feed-mina/Workstation_Hub/actions/workflows/windows.yml"
       },
       "deploy": {
@@ -94,7 +94,7 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-05T22:48:10Z",
+        "date": "2026-12-06T03:51:41Z",
         "message": "chore(projects-status): update status"
       },
       "build": {
@@ -106,7 +106,7 @@
       "deploy": {
         "state": "warn",
         "text": "취소됨",
-        "date": "2026-12-05T22:48:15Z"
+        "date": "2026-12-06T03:51:46Z"
       }
     },
     {
