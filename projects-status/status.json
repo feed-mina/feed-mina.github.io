@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:51:42.729Z",
+  "generatedAt": "2026-12-13T07:57:03.177Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -65,13 +65,13 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-12T08:53:23Z",
-        "message": "Merge pull request #29 from feed-mina/docs/readme-client-intro"
+        "date": "2026-12-13T00:17:08Z",
+        "message": "Merge pull request #30 from feed-mina/test/ha-external-address"
       },
       "build": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-12T08:54:45Z",
+        "date": "2026-12-13T00:18:34Z",
         "url": "https://github.com/feed-mina/Workstation_Hub/actions/workflows/windows.yml"
       },
       "deploy": {
@@ -94,7 +94,7 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-12T03:13:14Z",
+        "date": "2026-12-12T18:51:49Z",
         "message": "chore(projects-status): update status"
       },
       "build": {
@@ -106,7 +106,7 @@
       "deploy": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-12T03:14:01Z"
+        "date": "2026-12-12T18:52:29Z"
       }
     },
     {
