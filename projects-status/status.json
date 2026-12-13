@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:57:03.177Z",
+  "generatedAt": "2026-12-13T23:42:33.709Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -65,13 +65,13 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-13T00:17:08Z",
-        "message": "Merge pull request #30 from feed-mina/test/ha-external-address"
+        "date": "2026-12-13T13:12:12Z",
+        "message": "Windows 트레이 단일 화면과 Work-cycle 연결 개선"
       },
       "build": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-13T00:18:34Z",
+        "date": "2026-12-13T13:14:03Z",
         "url": "https://github.com/feed-mina/Workstation_Hub/actions/workflows/windows.yml"
       },
       "deploy": {
@@ -94,7 +94,7 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-12T18:51:49Z",
+        "date": "2026-12-13T07:57:10Z",
         "message": "chore(projects-status): update status"
       },
       "build": {
@@ -104,9 +104,9 @@
         "url": null
       },
       "deploy": {
-        "state": "ok",
-        "text": "성공",
-        "date": "2026-12-12T18:52:29Z"
+        "state": "warn",
+        "text": "취소됨",
+        "date": "2026-12-13T07:57:14Z"
       }
     },
     {
@@ -199,6 +199,6 @@
     "recent7": 2,
     "openPr": 2,
     "draftPr": 2,
-    "manual": 1
+    "manual": 2
   }
 }
