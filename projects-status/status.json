@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:42:33.709Z",
+  "generatedAt": "2026-12-14T13:51:48.238Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -94,8 +94,8 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-13T07:57:10Z",
-        "message": "chore(projects-status): update status"
+        "date": "2026-12-14T10:31:19Z",
+        "message": "fix: 이력서 PDF·경력 타임라인의 포스코DX 파견 종료일을 2025.12로 정정"
       },
       "build": {
         "state": "none",
@@ -104,9 +104,9 @@
         "url": null
       },
       "deploy": {
-        "state": "warn",
-        "text": "취소됨",
-        "date": "2026-12-13T07:57:14Z"
+        "state": "ok",
+        "text": "성공",
+        "date": "2026-12-14T10:32:01Z"
       }
     },
     {
@@ -199,6 +199,6 @@
     "recent7": 2,
     "openPr": 2,
     "draftPr": 2,
-    "manual": 2
+    "manual": 1
   }
 }
