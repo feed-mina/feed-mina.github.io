@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:29:53.531Z",
+  "generatedAt": "2026-12-18T17:50:55.824Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -94,7 +94,7 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-18T05:50:15Z",
+        "date": "2026-12-18T12:29:59Z",
         "message": "chore(projects-status): update status"
       },
       "build": {
@@ -104,9 +104,9 @@
         "url": null
       },
       "deploy": {
-        "state": "warn",
-        "text": "취소됨",
-        "date": "2026-12-18T05:50:21Z"
+        "state": "ok",
+        "text": "성공",
+        "date": "2026-12-18T12:31:00Z"
       }
     },
     {
@@ -199,6 +199,6 @@
     "recent7": 2,
     "openPr": 2,
     "draftPr": 2,
-    "manual": 2
+    "manual": 1
   }
 }
