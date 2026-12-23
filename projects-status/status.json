@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:41:21.688Z",
+  "generatedAt": "2026-12-23T08:40:19.118Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -10,9 +10,9 @@
       "live": "https://language-study-log.evolvix.workers.dev",
       "ok": true,
       "prs": {
-        "open": 2,
-        "draft": 2,
-        "stale": 2
+        "open": 0,
+        "draft": 0,
+        "stale": 0
       },
       "main": {
         "date": "2026-11-27T09:00:12Z",
@@ -94,7 +94,7 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-22T21:23:54Z",
+        "date": "2026-12-23T01:41:27Z",
         "message": "chore(projects-status): update status"
       },
       "build": {
@@ -106,7 +106,7 @@
       "deploy": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-22T21:24:54Z"
+        "date": "2026-12-23T01:42:17Z"
       }
     },
     {
@@ -197,8 +197,8 @@
   "summary": {
     "fail": 0,
     "recent7": 1,
-    "openPr": 2,
-    "draftPr": 2,
+    "openPr": 0,
+    "draftPr": 0,
     "manual": 1
   }
 }
