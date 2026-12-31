@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:47:59.528Z",
+  "generatedAt": "2026-12-31T17:48:58.696Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -94,8 +94,8 @@
         "stale": 0
       },
       "main": {
-        "date": "2026-12-31T02:27:40Z",
-        "message": "chore(projects-status): update status"
+        "date": "2026-12-31T11:05:59Z",
+        "message": "Merge pull request #43 from feed-mina/claude/fix-evol-links"
       },
       "build": {
         "state": "none",
@@ -106,7 +106,7 @@
       "deploy": {
         "state": "ok",
         "text": "성공",
-        "date": "2026-12-31T02:28:47Z"
+        "date": "2026-12-31T11:06:57Z"
       }
     },
     {
