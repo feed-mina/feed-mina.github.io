@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="naver-site-verification" content="0ec8aa545154b435d84d2d0d49c715f71abb496d" />
 <title>민예린 포트폴리오 | 제조 데이터·AI 자동화 풀스택 개발자</title>
-<meta name="description" content="풀스택 개발자 민예린의 포트폴리오입니다. 제조 센서 대시보드의 첫 조회를 18.0초에서 0.89초로 줄인 과정, KMovement의 여행지 검색, 사람 승인을 거치는 AI 자동화 사례를 소개합니다." />
+<meta name="description" content="풀스택 개발자 민예린의 포트폴리오입니다. KMovement 여행 AI, zegan-webcam 3D 비전, Work-cycle 업무 자동화, zegan-pat 임베디드 AI와 제조 데이터 문제 해결 사례를 소개합니다." />
 <link rel="canonical" href="https://feed-mina.github.io/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="민예린 포트폴리오" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://feed-mina.github.io/" />
 <meta property="og:title" content="민예린 포트폴리오 | 제조 데이터·AI 자동화 풀스택 개발자" />
-<meta property="og:description" content="풀스택 개발자 민예린의 포트폴리오입니다. 제조 센서 대시보드의 첫 조회를 18.0초에서 0.89초로 줄인 과정, KMovement의 여행지 검색, 사람 승인을 거치는 AI 자동화 사례를 소개합니다." />
+<meta property="og:description" content="풀스택 개발자 민예린의 포트폴리오입니다. KMovement 여행 AI, zegan-webcam 3D 비전, Work-cycle 업무 자동화, zegan-pat 임베디드 AI와 제조 데이터 문제 해결 사례를 소개합니다." />
 <meta property="og:image" content="https://feed-mina.github.io/assets/images/profile.jpg" />
 <meta property="og:image:alt" content="풀스택 개발자 민예린의 프로필 사진" />
 <meta name="twitter:card" content="summary" />
@@ -32,7 +32,7 @@
       "@id": "https://feed-mina.github.io/#profile-page",
       "url": "https://feed-mina.github.io/",
       "name": "민예린 포트폴리오 | 제조 데이터·AI 자동화 풀스택 개발자",
-      "description": "풀스택 개발자 민예린의 포트폴리오입니다. 제조 센서 대시보드의 첫 조회를 18.0초에서 0.89초로 줄인 과정, KMovement의 여행지 검색, 사람 승인을 거치는 AI 자동화 사례를 소개합니다.",
+      "description": "풀스택 개발자 민예린의 포트폴리오입니다. KMovement 여행 AI, zegan-webcam 3D 비전, Work-cycle 업무 자동화, zegan-pat 임베디드 AI와 제조 데이터 문제 해결 사례를 소개합니다.",
       "inLanguage": "ko",
       "isPartOf": {
         "@id": "https://feed-mina.github.io/#website"
@@ -1342,6 +1342,51 @@
   .wh-proof-link{font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#234f38;}
   @media(max-width:800px){.wh-card .pb-main{grid-template-columns:minmax(0,1fr);}.wh-visual{border-left:0;border-top:1px solid var(--line);padding:14px;}}
   @media(max-width:360px){.wh-store-proof{grid-template-columns:minmax(0,1fr);}.wh-store-proof img{max-width:200px;margin-inline:auto;}}
+
+  /* Recent product showcase — scoped to the four selected projects. */
+  .launch-showcase{margin:0 0 46px}
+  .launch-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 18px}
+  .launch-heading h3{font-size:clamp(24px,3vw,36px);font-weight:700;letter-spacing:-.045em;line-height:1.2}
+  .launch-heading p{color:var(--ink-dim);font-size:13px;text-align:right}
+  .launch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+  .launch-card{--project-color:var(--mint);min-width:0;overflow:hidden;border:1px solid var(--line-strong);border-radius:20px;background:var(--surface);scroll-margin-top:100px;transition:border-color .2s,box-shadow .2s}
+  .launch-card:hover{border-color:var(--project-color);box-shadow:var(--shadow)}
+  .launch-media{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;aspect-ratio:16/9;background:#181c23;padding:14px}
+  .launch-media img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain;border-radius:9px;display:block}
+  .launch-media.km{background:linear-gradient(130deg,#152c43,#202738)}
+  .launch-media.cam{background:linear-gradient(140deg,#3b2b29,#563c52)}
+  .launch-media.cycle{background:linear-gradient(145deg,#193833,#223e53)}
+  .launch-media.pet{background:linear-gradient(125deg,#3f3020,#645029)}
+  .launch-caption{padding:8px 20px;color:var(--ink-dim);font-size:11px;border-bottom:1px solid var(--line);line-height:1.5}
+  .launch-content{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px}
+  .launch-type{display:flex;align-items:center;justify-content:space-between;gap:10px;font:500 11px/1.5 "JetBrains Mono",monospace;color:var(--project-color)}
+  .launch-type b{font-family:inherit;color:var(--ink-dim);font-weight:500;text-align:right}
+  .launch-content h4{font-size:clamp(25px,3.3vw,38px);letter-spacing:-.045em;font-weight:700;line-height:1.14}
+  .launch-lead{font-size:17px;font-weight:600;line-height:1.5;word-break:keep-all}
+  .launch-desc{font-size:14px;color:var(--ink-dim);line-height:1.65;word-break:keep-all}
+  .launch-card .launch-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;list-style:none}
+  .launch-tags li{padding:4px 9px;border:1px solid var(--line);border-radius:6px;font:500 11px/1.5 "JetBrains Mono",monospace;color:var(--ink-dim);background:var(--bg-soft)}
+  .launch-update{display:grid;gap:3px;padding:12px 14px;background:var(--bg-soft);border-left:2px solid var(--project-color);border-radius:0 8px 8px 0;font-size:13px;word-break:keep-all}
+  .launch-update strong{color:var(--project-color);font-size:11px;letter-spacing:.04em}
+  .launch-update small{font-size:12px;color:var(--ink-dim)}
+  .launch-actions{display:flex;flex-wrap:wrap;gap:8px}
+  .launch-actions .btn{font-family:inherit;font-size:12px;padding:9px 13px;min-height:42px;white-space:normal}
+  .launch-actions .btn.primary{background:var(--project-color);color:#111718;border-color:transparent}
+  :root[data-theme="light"] .launch-actions .btn.primary{background:var(--project-color);color:white}
+  .launch-card a:focus-visible,.launch-card summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+  .launch-detail{border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--ink-dim)}
+  .launch-detail summary{color:var(--ink);cursor:pointer;font-weight:600;min-height:32px}
+  .launch-detail p{margin:8px 0;word-break:keep-all}
+  .launch-detail ul{padding-left:18px;display:grid;gap:5px;word-break:keep-all}
+  .launch-detail a{color:var(--project-color);text-decoration:underline;text-underline-offset:3px}
+  .launch-archive-title{margin:0 0 18px;font-size:22px;font-weight:600;letter-spacing:-.02em}
+  @media(max-width:740px){.launch-grid{grid-template-columns:1fr;gap:16px}.launch-heading{align-items:flex-start;flex-direction:column;gap:7px}.launch-heading p{text-align:left}.launch-content{padding:18px}.launch-media{padding:10px}.launch-media img{inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}.launch-showcase{margin-bottom:30px}}
+  @media(prefers-reduced-motion:reduce){.launch-card{transition:none}}
+
+  :root[data-theme="light"] #kmovement-latest{--project-color:#176c64 !important;}
+  :root[data-theme="light"] #zegan-webcam{--project-color:#a13b62 !important;}
+  :root[data-theme="light"] #work-cycle{--project-color:#3159a4 !important;}
+  :root[data-theme="light"] #zegan-pat{--project-color:#906011 !important;}
 </style>
 </head>
 <body>
@@ -1381,9 +1426,9 @@
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-intro">
-      <p class="eyebrow">Portfolio · 2026</p>
+      <p class="eyebrow">Portfolio · 2027</p>
       <h1>현장 데이터를 <span>쓸 수 있는 서비스로.</span></h1>
-      <p class="hero-summary">민예린입니다. 제조 센서 대시보드와 AI 자동화를 만드는 풀스택 개발자입니다.</p>
+      <p class="hero-summary">민예린입니다. 제조 데이터부터 AI 여행, 업무 자동화, 3D 비전과 임베디드까지 실제 문제를 제품으로 연결하는 풀스택 개발자입니다.</p>
       <div class="hero-actions">
         <a class="btn primary" href="#projects">프로젝트 보기 <span aria-hidden="true">↓</span></a>
         <a class="btn" href="manufacturing-ai/">제조 × AI Work <span aria-hidden="true">→</span></a>
@@ -1411,10 +1456,81 @@
       <div class="num">01 / Projects</div>
       <div>
         <h2>Featured <span class="it">Projects.</span></h2>
-        <p class="blurb">최근 만든 스마트홈 서비스, Microsoft Store 등록 Windows 앱, 대표 문제 해결 사례입니다. 카드마다 실제 화면과 서비스의 목적, 구현한 구조를 소개합니다.</p>
+        <p class="blurb">여행 AI, 실시간 3D 비전, 업무 자동화, 임베디드 AI까지 최근 네 프로젝트를 먼저 소개합니다. 기존 제품과 제조 데이터의 문제 해결 사례도 이어서 볼 수 있습니다.</p>
       </div>
     </div>
 
+
+    <div class="launch-showcase" aria-labelledby="launch-heading">
+      <div class="launch-heading"><h3 id="launch-heading">지금 만들고 있는 제품들</h3><p>GitHub 기본 브랜치 기준 · 2027.01.02 확인</p></div>
+      <div class="launch-grid">
+        <article class="launch-card" id="kmovement-latest" aria-labelledby="kmovement-latest-title" style="--project-color:#8fd6c7">
+          <figure>
+            <div class="launch-media km"><img src="https://raw.githubusercontent.com/feed-mina/KMovement/98bf072ef6e6cc5c57aa3994d4d8b3dd940a0952/docs/portfolio/2026-10-29-ux-showcase/KMovement-capture-overview.jpg" alt="KMovement 실제 서비스 주요 화면 23종 모음" loading="lazy" decoding="async"></div>
+            <figcaption class="launch-caption">실제 운영 화면 23종 · 2026.10.29 캡처</figcaption>
+          </figure>
+          <div class="launch-content">
+            <div class="launch-type"><span>AI TRAVEL · WEB / MOBILE</span><b>main · 2027.01.02</b></div>
+            <h4 id="kmovement-latest-title">KMovement</h4>
+            <p class="launch-lead">근거가 있는 장소만 추천하는 K-컬처 여행</p>
+            <p class="launch-desc">팬이 좋아하는 아티스트와 여행 목적, 기간을 선택하면 장소 데이터와 관계 정보를 바탕으로 일별 코스를 만들고 지도에 표시합니다.</p>
+            <ul class="launch-tags" aria-label="주요 기술"><li>Next.js</li><li>FastAPI</li><li>Spring Boot</li><li>PostGIS</li><li>GraphRAG</li></ul>
+            <div class="launch-update"><strong>최근 변경 사항</strong><span>공연 화면 일본어·중국어 번체 지원 및 제휴 예약 링크 표시</span><small>앱 0.3.20 소스 기록 · 스토어 반영 여부 미확인</small></div>
+            <div class="launch-actions"><a class="btn primary" href="/projects-2027/#kmovement-latest">화면·기술 사례</a><a class="btn" href="https://kmovement.feedmina.tech/view/ROUTE_PLANNER" target="_blank" rel="noopener noreferrer">여행 코스 열기</a><a class="btn" href="/kmovement-rag/">검색 설계</a><a class="btn" href="https://github.com/feed-mina/KMovement" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            <details class="launch-detail"><summary>설계 포인트 및 검증 범위</summary><ul><li>장소·지역 조건과 의미 검색을 분리하고 근거가 없으면 없다고 표시</li><li>아티스트·촬영지 관계를 따라가는 GraphRAG(그래프 기반 검색 증강 생성)</li><li>공연 데이터 수집·승인 후 공개 구조 및 광고 표시 지점 추가</li></ul><p>검색 기준값의 정량 평가와 최신 앱 배포 여부는 별도 확인이 필요합니다. 영상·음성 생성은 실험 기능입니다.</p><a href="https://github.com/feed-mina/KMovement/pull/426" target="_blank" rel="noopener noreferrer">최신 PR #426</a></details>
+          </div>
+        </article>
+        <article class="launch-card" id="zegan-webcam" aria-labelledby="zegan-webcam-title" style="--project-color:#f6a9bb">
+          <figure>
+            <div class="launch-media cam"><img src="https://raw.githubusercontent.com/feed-mina/zegan-webcam/73f075e1208fd4aea666cfe01fe6befb3e3aa77e/docs/soft-chick.webp" alt="표정과 손동작을 따라 하는 3D 병아리의 여러 모습" loading="lazy" decoding="async"></div>
+            <figcaption class="launch-caption">저장소의 3D 병아리 구현 예시</figcaption>
+          </figure>
+          <div class="launch-content">
+            <div class="launch-type"><span>COMPUTER VISION · 3D</span><b>main · 2027.01.02</b></div>
+            <h4 id="zegan-webcam-title">zegan-webcam</h4>
+            <p class="launch-lead">웹캠 속 나를 따라 움직이는 3D 캐릭터</p>
+            <p class="launch-desc">웹캠의 얼굴·자세·손동작을 읽어 병아리와 3D 아바타에 전달합니다. 나만의 방을 꾸미고 움직이는 캐릭터를 볼 수 있는 실시간 공간 실험입니다.</p>
+            <ul class="launch-tags" aria-label="주요 기술"><li>JavaScript</li><li>MediaPipe</li><li>GNM</li><li>Blender</li><li>Webcam</li></ul>
+            <div class="launch-update"><strong>최근 변경 사항</strong><span>모바일 버튼 44px 이상·방 촬영 QR 연결·오류 안내 개선</span><small>브라우저 시험 코드 포함 · 실웹캠 성능 추가 확인</small></div>
+            <div class="launch-actions"><a class="btn primary" href="/projects-2027/#zegan-webcam">화면·기술 사례</a><a class="btn" href="https://github.com/feed-mina/zegan-webcam#readme" target="_blank" rel="noopener noreferrer">프로젝트 보기</a><a class="btn" href="https://github.com/feed-mina/zegan-webcam/blob/main/docs/soft-chick.webp" target="_blank" rel="noopener noreferrer">3D 병아리 예시</a></div>
+            <details class="launch-detail"><summary>설계 포인트 및 검증 범위</summary><ul><li>얼굴 특징 추적과 자세 변환, 표정·손동작을 캐릭터에 반영</li><li>3D 나·병아리·룸 테마, 두 사람 추적 및 방송 화면 실험</li><li>웹캠 사진은 로컬에서 처리하는 모드 제공</li></ul><p>3D 방·방송은 시험판이며 일부 모델은 이용 조건상 공개 재배포가 제한됩니다. 실웹캠·실기기 검증은 추가로 필요합니다.</p><a href="https://github.com/feed-mina/zegan-webcam/pull/54" target="_blank" rel="noopener noreferrer">최신 PR #54</a></details>
+          </div>
+        </article>
+        <article class="launch-card" id="work-cycle" aria-labelledby="work-cycle-title" style="--project-color:#93b9ff">
+          <figure>
+            <div class="launch-media cycle"><img src="https://raw.githubusercontent.com/feed-mina/work-cycle-portfolio/58bba1ffb397f5294af30d578a3adbe9b969b8b7/docs/screen-code-handover/assets/components/S01-cycle-board.png" alt="Work-cycle 공개 포트폴리오의 하루 사이클 보드" loading="lazy" decoding="async"></div>
+            <figcaption class="launch-caption">공개 포트폴리오 사본의 사이클 보드 · 최신 Android 화면은 아님</figcaption>
+          </figure>
+          <div class="launch-content">
+            <div class="launch-type"><span>WORKFLOW · TEAM PRODUCTIVITY</span><b>main · 2027.01.02</b></div>
+            <h4 id="work-cycle-title">Work-cycle</h4>
+            <p class="launch-lead">계획·회의·검증·공유를 하나의 업무 흐름으로</p>
+            <p class="launch-desc">일정, 회의록, 칸반, 검증 기록, 주간 보고를 연결해 팀의 작업 과정이 흩어지지 않도록 돕는 도구입니다.</p>
+            <ul class="launch-tags" aria-label="주요 기술"><li>TypeScript</li><li>Hono</li><li>Cloudflare Workers</li><li>D1</li><li>Android</li></ul>
+            <div class="launch-update"><strong>최근 변경 사항</strong><span>Android 공유 보고서·스피커 예약 브라우저 연동 및 실습용 APK 검증 절차 추가</span><small>소스 구현 기준 · 실기기·운영 연결 별도 검증</small></div>
+            <div class="launch-actions"><a class="btn primary" href="/projects-2027/#work-cycle">화면·기술 사례</a><a class="btn" href="https://work-cycle-demo.minyerin.chatgpt.site/" target="_blank" rel="noopener noreferrer">공개 체험판</a><a class="btn" href="/work-cycle/">업무 흐름 사례</a><a class="btn" href="https://github.com/feed-mina/work-cycle-portfolio" target="_blank" rel="noopener noreferrer">공개 코드</a></div>
+            <details class="launch-detail"><summary>설계 포인트 및 검증 범위</summary><ul><li>회의록에서 할 일을 추적하고 칸반·주간 보고로 이어지는 작업 사이클</li><li>Cloudflare Workers API와 D1 데이터베이스 기반 애플리케이션</li><li>독립 개인·팀 계정 공간 구현 작업, 운영 데이터와 분리</li></ul><p>원본은 비공개입니다. 공개 코드와 체험판은 별도 사본이며 최신 개발 내용과 차이가 있을 수 있습니다. 회원가입·스피커 예약의 실제 운영 동작은 미확인입니다.</p><a href="https://github.com/feed-mina/work-cycle-portfolio#readme" target="_blank" rel="noopener noreferrer">공개 포트폴리오 README</a> · <a href="/nblog-demo.html">NBlog 후기 초안 체험</a></details>
+          </div>
+        </article>
+        <article class="launch-card" id="zegan-pat" aria-labelledby="zegan-pat-title" style="--project-color:#f4cf75">
+          <figure>
+            <div class="launch-media pet"><img src="https://raw.githubusercontent.com/feed-mina/zegan-pat/62331552bd9f0f2da14217999cd12c2e2acd6999/docs/preview-jaegan.png" alt="K10 AI 펫 재간이의 표정·시계 등 화면 디자인 미리보기" loading="lazy" decoding="async"></div>
+            <figcaption class="launch-caption">저장소의 K10 화면 시뮬레이션 · 실제 보드 사진 아님</figcaption>
+          </figure>
+          <div class="launch-content">
+            <div class="launch-type"><span>EMBEDDED AI · IoT</span><b>main · 2026.12.29</b></div>
+            <h4 id="zegan-pat-title">zegan-pat</h4>
+            <p class="launch-lead">손안에서 반응하고 도와주는 AI 펫 재간이</p>
+            <p class="launch-desc">K10 보드의 센서, 버튼, 카메라와 화면을 활용해 표정·알람·도착 정보·녹음·대화·통역·사진 설명을 연결하는 휴대형 펫 프로젝트입니다.</p>
+            <ul class="launch-tags" aria-label="주요 기술"><li>ESP32-S3</li><li>Arduino C++</li><li>Python</li><li>Gemini</li><li>IoT</li></ul>
+            <div class="launch-update"><strong>최근 변경 사항</strong><span>사진을 JPG로 압축해 서버로 보내는 경로 개선</span><small>일부 실물 측정 기록 · 전체 기능 검증 진행 필요</small></div>
+            <div class="launch-actions"><a class="btn primary" href="/projects-2027/#zegan-pat">화면·기술 사례</a><a class="btn" href="https://github.com/feed-mina/zegan-pat#readme" target="_blank" rel="noopener noreferrer">프로젝트 보기</a><a class="btn" href="https://github.com/feed-mina/zegan-pat/blob/main/docs/preview-v2.png" target="_blank" rel="noopener noreferrer">펫 화면 예시</a></div>
+            <details class="launch-detail"><summary>설계 포인트 및 검증 범위</summary><ul><li>기분·에너지와 센서 입력에 따라 캐릭터 상태를 바꾸는 펌웨어</li><li>버튼 화면 전환, 녹음 및 사진 저장, AI 서버와 통역·사진 설명 연결</li><li>사진 설명의 저장 및 전송을 분리하고 응답 지연을 줄이는 개선</li></ul><p>블루투스 휴대폰 연동은 시험 단계이며 전체 기능 및 배터리·케이스 통합은 실물 확인이 필요합니다.</p><a href="https://github.com/feed-mina/zegan-pat/pull/26" target="_blank" rel="noopener noreferrer">최신 PR #26</a></details>
+          </div>
+        </article>
+      </div>
+    </div>
+    <h3 class="launch-archive-title">다른 제품과 문제 해결 사례</h3>
 
     <article class="pb-card" id="paybridge" aria-labelledby="paybridge-title">
       <div class="pb-main">
@@ -1566,20 +1682,7 @@
       </div>
     </article>
 
-    <article class="case work-cycle-demo" id="work-cycle" aria-labelledby="work-cycle-title">
-      <div class="b">
-        <h3 id="work-cycle-title">work-cycle</h3>
-        <p class="q">회의에서 정한 일을 칸반으로 추적하고 주간보고로 정리합니다. 기본 체험판은 로그인 없이 예시 데이터로 사용할 수 있습니다.</p>
-        <div class="ln">
-          <a class="btn primary" href="/work-cycle/">work-cycle 회의록·칸반 사례 보기</a>
-          <a class="btn" href="/work-cycle-demo/" target="_blank" rel="noopener" style="display: none;">최신 기능 체험판 열기</a>
-          <a class="btn" href="https://work-cycle-demo.minyerin.chatgpt.site/" target="_blank" rel="noopener">기본 기능 체험판 열기</a>
-          <a class="btn" href="/nblog-demo.html" target="_blank" rel="noopener">NBlog 후기 초안 체험하기</a>
-          <a class="btn" href="https://work-cycle.evolvix.workers.dev/s/m/aa04c42ec5f7e5084e57814953864fe52d1a51e18c5d0dd153d12ab98afc365c" target="_blank" rel="noopener" style="display: none;">Work-cycle·자비스·NBlog 연결 설계 ↗</a>
-          <a class="btn" href="https://work-cycle.evolvix.workers.dev/s/m/a885dcc78bf1b8abc24db0e8c7a0430e201bc448447ecb022f508676eac7b703" target="_blank" rel="noopener" style="display: none;">NBlog 화면·코드 가이드 ↗</a>
-        </div>
-      </div>
-    </article>
+
 
     <article class="case work-cycle-demo" id="continy" aria-labelledby="continy-title">
       <div class="b">
