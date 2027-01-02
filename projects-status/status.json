@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:44:37.515Z",
+  "generatedAt": "2027-01-02T20:40:21.036Z",
   "repos": [
     {
       "name": "language-study-log",
@@ -94,8 +94,8 @@
         "stale": 0
       },
       "main": {
-        "date": "2027-01-02T10:26:56Z",
-        "message": "Portfolio: four project case studies and 2027 showcase (#44)"
+        "date": "2027-01-02T15:44:43Z",
+        "message": "chore(projects-status): update status"
       },
       "build": {
         "state": "none",
@@ -104,9 +104,9 @@
         "url": null
       },
       "deploy": {
-        "state": "ok",
-        "text": "성공",
-        "date": "2027-01-02T10:27:42Z"
+        "state": "warn",
+        "text": "취소됨",
+        "date": "2027-01-02T15:44:48Z"
       }
     },
     {
@@ -199,6 +199,6 @@
     "recent7": 2,
     "openPr": 0,
     "draftPr": 0,
-    "manual": 1
+    "manual": 2
   }
 }
